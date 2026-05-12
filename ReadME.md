@@ -105,4 +105,4 @@ We are using Supabase as our database with direct SQL queries.
 
 ---
 
-*This is our first project built from the ground up. Scope is kept simple on purpose — we wanted something we can fully understand, explain, and defend. We will keep improving it after the VIVA too.*
+*This is our first project built from the ground up. Scope is kept simple on purpose — we wanted something we can fully understand, explain, and defend. We will keep improving it after the VIVA too.
